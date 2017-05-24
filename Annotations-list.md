@@ -1,4 +1,4 @@
-## Configuration annotations
+## <br>Configuration annotations
 <b>@Configuration</b> - class is sqlightning configuration
 
 <b>@Main</b> - configuration is main configuration
