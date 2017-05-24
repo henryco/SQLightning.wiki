@@ -20,5 +20,5 @@ To get access to basic repository functionality, just create interface annotated
 ## Run it!
 <img src="https://raw.githubusercontent.com/henryco/SQLightning/master/howto/Screenshot%20from%202017-05-23%2023-49-24.png"/><br><br>
 To make it come to life, invoke <b>SQLightning.run(...)</b> method when your application start.
-Than you can call repository builder wherever the app-context is in reach to create required repository and work with database as it is shown in the screenshot below.<br><br>
+Than you can call repository builder wherever the app-context is in reach to create required repository and work with database as it is shown in the screenshot below. Pay attention, <b>SQLightning.run(...)</b> must be called only one time, other next calls will be ignored.<br><br>
 <img src="https://raw.githubusercontent.com/henryco/SQLightning/master/howto/Screenshot%20from%202017-05-24%2000-13-27.png"/>
