@@ -1,4 +1,4 @@
-## Create main configuration class
+## <br>Create main configuration class
 <img src="https://raw.githubusercontent.com/henryco/SQLightning/master/howto/Screenshot%20from%202017-05-23%2023-53-34.png"/> 
 <br><br><br>
 
