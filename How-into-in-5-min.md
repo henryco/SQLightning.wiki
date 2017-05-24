@@ -23,5 +23,5 @@ To make it come to life, invoke <b>SQLightning.run(...)</b> method when your app
 Than you can call repository builder wherever the app-context is in reach to create required repository and work with database as it is shown in the screenshot below. Pay attention, <b>SQLightning.run(...)</b> must be called only one time, other next calls will be ignored.<br><br>
 <img src="https://raw.githubusercontent.com/henryco/SQLightning/master/howto/Screenshot%20from%202017-05-24%2000-13-27.png"/>
 <br><br>
-That is! You also may read about advanced features <a href="https://github.com/henryco/SQLightning/wiki/Advanced-features"> here</a>.
+That is! You also may read about advanced features <a href="https://github.com/henryco/SQLightning/wiki/Advanced-features"> here</a> or list of all annotations <a href="https://github.com/henryco/SQLightning/wiki/List-of-annotations"> here</a>.
 
